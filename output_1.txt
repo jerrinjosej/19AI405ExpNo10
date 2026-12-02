@@ -1,0 +1,12 @@
+Example 1:
+Initial state: {'A': 'Table', 'B': 'Table'}
+Goal state: {'A': 'B', 'B': 'Table'}
+Plan: ['move_A_to_B']
+Final state: {'A': 'B', 'B': 'Table'}
+Goal reached: True
+Example 2:
+Initial state: {'A': 'Table', 'B': 'Table', 'C': 'Table'}
+Goal state: {'A': 'B', 'B': 'C', 'C': 'Table'}
+Plan: ['move_A_to_B', 'move_B_to_C']
+Final state: {'A': 'B', 'B': 'C', 'C': 'Table'}
+Goal reached: True
